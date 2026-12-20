@@ -1,0 +1,183 @@
+@use "./base.scss";
+
+// put your custom CSS here!
+.text-red { color:#ef4444; }
+.text-green { color:#16a34a; }
+.bg-amber { background:#fef3c7; }
+.badge {
+  background:#e5e7eb; color:#111827;
+  padding:0 .35em; border-radius:.4em;
+}
+
+/* 常用字体栈 */
+.font-serif   { font-family: 'Noto Serif SC', ui-serif, serif; }
+.font-sans    { font-family: 'Inter', 'Noto Sans SC', ui-sans-serif, system-ui, sans-serif; }
+.font-mono    { font-family: 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace; }
+.font-hand    { font-family: 'LXGW WenKai', 'Comic Sans MS', cursive; }
+
+/* 宋体：Windows 常见 SimSun，macOS 常见 Songti SC */
+.font-song { font-family: "SimSun", "Songti SC", "STSong", serif; }
+
+/* 楷体：Windows 常见 KaiTi，macOS 常见 Kaiti SC */
+.font-kai { font-family: "KaiTi", "Kaiti SC", "STKaiti", serif; }
+
+/* 笔记专用字体 */
+.note-kai  { font-family: "KaiTi", "Kaiti SC", "STKaiti", serif; }
+.note-song { font-family: "SimSun", "Songti SC", "STSong", serif; }
+
+/* 隶书（Windows 自带 LiSu，macOS 有隶书变体） */
+.font-li { font-family: "LiSu", "隶书", "FZLiShu", "STZhongsong", serif; }
+
+/* 春秋金文 / 早期大篆 */
+@font-face {
+  font-family: "DaZhuanWeb";
+  src: url("/static/fonts/jinwendazhuan.ttf") format("truetype");
+  font-display: swap;
+}
+
+.font-dazhuan {
+  font-family: "DaZhuanWeb", "金文大篆", serif;
+}
+
+/* 方正小篆体 */
+@font-face {
+  font-family: "XiaoZhuanWeb";
+  src: url("/static/fonts/fangzhengxiaozhuan.ttf") format("truetype");
+  font-display: swap;
+}
+
+.font-xiaozhuan {
+  font-family: "XiaoZhuanWeb", "方正小篆体", serif;
+}
+
+/* 编辑态也一起改（Obsidian 新编辑器 CM6） */
+.markdown-source-view.mod-cm6.note-kai  .cm-content { font-family: "KaiTi","Kaiti SC","STKaiti",serif; }
+.markdown-source-view.mod-cm6.note-song .cm-content { font-family: "SimSun","Songti SC","STSong",serif; }
+
+.quote-attr-bottom {
+  display: flex;
+  width: 98%;
+  align-items: flex-end;   /* 关键：底对齐右侧署名与左侧文本的最后一行 */
+  
+  /* --- 新增：解决阅读模式挤在一起的问题 --- */
+  margin-top: 1em;         /* 顶部外边距 */
+  margin-bottom: 1em;      /* 底部外边距，让每一行引用之间有空隙 */
+  line-height: 1.6;        /* 增加行高，让文字不那么拥挤 */
+}
+
+.quote-attr-bottom .text {
+  flex: 1 1 auto;
+  min-width: 0;            /* 允许换行 */
+}
+
+.quote-attr-bottom .attr {
+  margin-left: 1em;
+  white-space: nowrap;      /* 署名保持一行 */
+  text-align: right;
+  opacity: 0.8;
+  font-style: italic;
+  font-size: 0.9em;         /* 署名略微缩小一点点，视觉更平衡 */
+}
+
+/* 移动端适配 */
+@media (max-width: 600px) {
+  .quote-attr-bottom {
+    display: block;  /* 垂直堆叠 */
+  }
+  .quote-attr-bottom .attr {
+    display: block;
+    margin-left: 0;
+    margin-top: 0.25em;
+    text-align: right;
+    white-space: normal; 
+  }
+}
+
+
+/* 右侧栏整体 */
+.page > #quartz-body .sidebar.right {
+  padding-top: 1rem !important;
+  gap: 0.75rem;
+}
+
+/* TOC 外层：负责收口，防止内容压到 Graph */
+.page > #quartz-body .sidebar.right > .toc {
+  min-height: 0;
+  overflow: hidden !important;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 展开时正常占空间 */
+.page > #quartz-body .sidebar.right > .toc:not(:has(.toc-header.collapsed)) {
+  flex: 0 1 auto;
+}
+
+/* 收起时只保留标题行 */
+.page > #quartz-body .sidebar.right > .toc:has(.toc-header.collapsed) {
+  flex: 0 0 auto !important;
+  height: auto !important;
+  min-height: 2.4rem;
+  padding-bottom: 0;
+}
+
+/* TOC 标题行 */
+.page > #quartz-body .sidebar.right .toc-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 2.4rem;
+  margin: 0;
+}
+
+/* 收起后隐藏目录内容 */
+.page > #quartz-body .sidebar.right .toc-content.collapsed {
+  display: none !important;
+}
+
+/* 真正滚动的是这里 */
+.page > #quartz-body .sidebar.right ul.toc-content.overflow {
+  max-height: min(40vh, 380px) !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  box-sizing: border-box;
+  scrollbar-gutter: stable;
+  padding-right: 0.75rem !important;
+  padding-bottom: 1rem !important;
+  margin: 0;
+  mask-image: none !important;
+  -webkit-mask-image: none !important;
+}
+
+/* 最后一项留一点余量，别贴底 */
+.page > #quartz-body .sidebar.right ul.toc-content.overflow > li:last-child {
+  margin-bottom: 0.5rem;
+}
+
+/* Graph 稍微和上面拉开一点 */
+.page > #quartz-body .sidebar.right .graph {
+  margin-top: 0.25rem;
+}
+
+.page > #quartz-body .sidebar.right .graph > .graph-outer {
+  height: 180px !important;
+}
+
+.zhaoshu-block {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  direction: ltr;
+
+  font-size: 40px;
+  color: #d00000;
+
+  line-height: 0.5;
+  letter-spacing: 0em;
+  white-space: pre-wrap;
+
+  font-family: "XiaoZhuanWeb", "方正小篆体", serif;
+
+  max-height: 40vh;
+  overflow-x: auto;
+  padding: 0.3em;
+}

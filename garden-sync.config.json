@@ -1,0 +1,58 @@
+{
+  "contentRoot": "content",
+  "assetDirectory": "@files",
+  "preserve": ["index.md"],
+  "publish": [
+    { "source": "个人/独白.md", "target": "独白.md" },
+    
+    { "source": "Reading/个人成长/被讨厌的勇气/note.md", "target": "Reading/个人成长/被讨厌的勇气/note.md"},
+
+    { "source": "Reading/哲学宗教/中国哲学简史/note.md", "target": "Reading/哲学宗教/中国哲学简史/note.md"},
+    { "source": "Reading/哲学宗教/正见/note.md", "target": "Reading/哲学宗教/正见/note.md" },
+    { "source": "Reading/哲学宗教/波若波罗蜜多心经/note.md", "target": "Reading/哲学宗教/波若波罗蜜多心经/note.md" },
+    { "source": "Reading/哲学宗教/道德经/note.md", "target": "Reading/哲学宗教/道德经/note.md" },
+    { "source": "Reading/哲学宗教/苏菲的世界/note.md", "target": "Reading/哲学宗教/苏菲的世界/note.md"},
+    { "source": "Reading/哲学宗教/逻辑学导论/note.md", "target": "Reading/哲学宗教/逻辑学导论/note.md"},
+    
+    { "source": "Reading/心理两性/分析心理学的理论与实践/note.md", "target": "Reading/心理两性/分析心理学的理论与实践/note.md"},
+    { "source": "Reading/心理两性/分析心理学的理论与实践/治疗移情的四个阶段.md", "target": "Reading/心理两性/分析心理学的理论与实践/治疗移情的四个阶段.md"},
+    { "source": "Reading/心理两性/第二性/note.md", "target": "Reading/心理两性/第二性/note.md" },
+    { "source": "Reading/心理两性/亲密关系/note.md", "target": "Reading/心理两性/亲密关系/note.md" },
+    { "source": "Reading/心理两性/身体由我：关于了不起的女性身体的一切/note.md", "target": "Reading/心理两性/身体由我：关于了不起的女性身体的一切/note.md" },
+    
+    { "source": "Reading/社会经济/穷查理宝典/note.md", "target": "Reading/社会经济/穷查理宝典/note.md"},
+    { "source": "Reading/社会经济/穷查理宝典/全归因治学方法.md", "target": "Reading/社会经济/穷查理宝典/全归因治学方法.md"},
+    
+    { "source": "Reading/自然科学/自私的基因/note.md", "target": "Reading/自然科学/自私的基因/note.md"},
+    { "source": "Reading/自然科学/自私的基因/沉默稳定定理.md", "target": "Reading/自然科学/自私的基因/沉默稳定定理.md"},
+    { "source": "Reading/自然科学/自私的基因/两性博弈.md", "target": "Reading/自然科学/自私的基因/两性博弈.md"},
+    
+    { "source": "个人/日记/2024.md", "target": "日记/2024.md" },
+    { "source": "个人/日记/2025.md", "target": "日记/2025.md" },
+    { "source": "个人/日记/2026.md", "target": "日记/2026.md" },
+
+    { "source": "个人/杂谈/关于佛教的辩论.md", "target": "杂谈/关于佛教的辩论.md" },
+    { "source": "个人/杂谈/天道忌满.md", "target": "杂谈/天道忌满.md" },
+    { "source": "个人/杂谈/存在主义哲学家的黑料.md", "target": "杂谈/存在主义哲学家的黑料.md" },
+    { "source": "个人/杂谈/心脉受损 & 少年心气.md", "target": "杂谈/心脉受损 & 少年心气.md" },
+    { "source": "个人/杂谈/泪痣.md", "target": "杂谈/泪痣.md" },
+    { "source": "个人/杂谈/物理与佛道.md", "target": "杂谈/物理与佛道.md" },
+    { "source": "个人/杂谈/王者归来.md", "target": "杂谈/王者归来.md" },
+    { "source": "个人/杂谈/轮回.md", "target": "杂谈/轮回.md" },
+    { "source": "个人/杂谈/基础社交手册.md", "target": "杂谈/基础社交手册.md" },
+    { "source": "个人/杂谈/现代都市求生手册.md", "target": "杂谈/现代都市求生手册.md" },
+
+    { "source": "个人/行迹/写给哲的一封信.md", "target": "行迹/写给哲的一封信.md" },
+    { "source": "个人/行迹/初中毕业感言.md", "target": "行迹/初中毕业感言.md" },
+    { "source": "个人/行迹/大一心理论文.md", "target": "行迹/大一心理论文.md" },
+    { "source": "个人/行迹/星夜之中.md", "target": "行迹/星夜之中.md" },
+    { "source": "个人/行迹/若辰.md", "target": "行迹/若辰.md" },
+    { "source": "个人/行迹/独处.md", "target": "行迹/独处.md" },
+    { "source": "个人/行迹/青时/别再等上岸.md", "target": "行迹/青时/别再等上岸.md" },
+    { "source": "个人/行迹/青时/心向善, 行如镜.md", "target": "行迹/青时/心向善, 行如镜.md" },
+    
+    { "source": "AI/AIGC/RigidPE/相机成像.md", "target": "AI/AIGC/RigidPE/相机成像.md" },
+    { "source": "AI/AIGC/RigidPE/注意力位置编码 - 群论.md", "target": "AI/AIGC/RigidPE/注意力位置编码 - 群论.md" },
+    { "source": "AI/AIGC/RigidPE/SE3 representation.md", "target": "AI/AIGC/RigidPE/SE3 representation.md" }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "cleanUrls": true,
+  "git": {
+    "deploymentEnabled": {
+      "dependabot/**": false
+    }
+  }
+}
